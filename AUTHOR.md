@@ -10,6 +10,9 @@ ORCID: https://orcid.org/0009-0007-6111-4182
 
 Newest first, from the ORCID record.
 
+- Agentic Authority and Holonic Trust: A Proof of Holonic Trust Extension for Bounded Delegation, Verifiable Authority and Resilient Governance in Autonomous AI Systems. Preprint v2.7, November 2026 (30 Nov). Zenodo. https://doi.org/10.5281/zenodo.24680814
+- Formal Verification of Non-Expansive Delegation in Holonic Agent Systems. Preprint v1.1, November 2026 (30 Nov). Zenodo. https://doi.org/10.5281/zenodo.24679613
+- Agentic Authority and Holonic Trust (earlier version, v2.5). Preprint, November 2026 (30 Nov). Zenodo. https://doi.org/10.5281/zenodo.24679393
 - Organisational Authority and Access Control (OAAC): A Holonic Framework for Verifiable Permissions, Delegated Authority and Organisational Security. Preprint, November 2026. Zenodo. https://doi.org/10.5281/zenodo.24628420
 - QR-VAL Technical Specification 1.0: Quantum-Resilient Verifiable Authority Lineage. Preprint, November 2026. Zenodo. https://doi.org/10.5281/zenodo.24629221
 - Quantum-Resilient Proof of Holonic Trust (QR-PoHT): A Framework for Cryptographic Agility, Verifiable Authority and Long-Term Trust Preservation. Preprint, November 2026. Zenodo. https://doi.org/10.5281/zenodo.24628855
