@@ -7,8 +7,8 @@
 ### Core Stack (all in one record)
 - **RC1** — Immutable canonical DAG specification (foundation)
 - **PoHT 3.0** — Operational semantics, temporal graph embeddings, runnable demo
-- **Profile B** — zk-STARK circuits for verifiable acyclicity + threshold projection
-- **Profile C** — Merkle audit logs for institutional oversight & reproducibility
+- **Profile B** — zk-STARK circuits for verifiable acyclicity + threshold projection (specified in the papers; a [prototype](prototype/) is provided, and it is not a real zk-STARK)
+- **Profile C** — Merkle audit logs for institutional oversight & reproducibility (specified in the papers; a [prototype](prototype/) is provided)
 
 **All extensions are strictly neutral and reference RC1 verbatim.**
 
