@@ -14,6 +14,11 @@
 
 ### Quick Start
 ```bash
-git clone https://github.com/yourusername/poht.git
-cd poht
-python code/poht_demo.py
+git clone https://github.com/BravoForus/poht-framework.git
+cd poht-framework
+```
+
+The runnable demo code is coming. Until then, the specifications are published on Zenodo (see [AUTHOR.md](AUTHOR.md) for the full list).
+
+### Author and licence
+Created and owned by Christiaan (Chris) Prinsloo. See [AUTHORS.md](AUTHORS.md). Licensed under the [Apache License 2.0](LICENSE).
